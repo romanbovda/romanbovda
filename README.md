@@ -1,5 +1,5 @@
 ### Roman Bovda
-**Principal SRE | Cloud FinOps Architect | Sovereign AI Infrastructure**
+**Principal SRE & Cloud FinOps Architect**
 
 I architect and optimize Enterprise-grade cloud environments for Series A/B startups, ensuring zero-trust security and peak financial efficiency.
 
